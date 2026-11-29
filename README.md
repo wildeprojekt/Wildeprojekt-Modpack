@@ -23,7 +23,6 @@ Update:
 - Fabric Language Kotlin 1.13.13 to 1.14.2
 - Ixeris 4.6.5 to 4.6.11
 - No Chat Reports 2.2.3 to 2.2.6
-- SchemNexus 1.0.2 to 1.0.3
 - ArdaCraft Resource Pack 1.2.8 to 1.2.10
 
 Add:
@@ -34,6 +33,7 @@ Add:
 
 Remove:
 - Entity View Distance
+- SchemNexus
 
 ### 1.2.1
 The Paintbrush mod fixed a bug for painting waterlogged layers

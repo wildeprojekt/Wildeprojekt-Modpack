@@ -1161,21 +1161,6 @@
       "fileSize": 77659
     },
     {
-      "path": "mods/schemnexus-1.0.3.jar",
-      "hashes": {
-        "sha1": "8c0bbec1a127e52a54f88827f6a16228c71089e2",
-        "sha512": "1c48497934d2d83b572b46bfb8854f445b941921830265ca4eaa6ff21ff8e98f1d61456e10dd0a5c71dd642307784069324e6aa876c77b896b0d1784a1454227"
-      },
-      "env": {
-        "server": "required",
-        "client": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/smCbbfMv/versions/T59M168e/schemnexus-1.0.3.jar"
-      ],
-      "fileSize": 14427063
-    },
-    {
       "path": "mods/Searchables-fabric-1.20.1-1.0.3.jar",
       "hashes": {
         "sha1": "d7cbd06088a90f8adfd4bb9a99d1c256bcdf22a1",
