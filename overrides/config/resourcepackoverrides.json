@@ -65,11 +65,15 @@
     },
     "file/ACRP Architects Patch.zip": {
       "title": "\"\ue691 ACRP Architects Patch\"",
-      "description": "\"Makes Architects 1.0.3 consistent with the ACRP (Place above ACRP)\""
+      "description": "\"Makes Architects 1.0.3 consistent with the ACRP (Place above \ue691ACRP)\""
     },
     "file/Circinus-Overlay.zip": {
       "title": "\"\uf007 Project Circinus\"",
-      "description": "\"[Overlay] Resource pack for Circinus\n(Requires ACRP)\""
+      "description": "\"[Overlay] Resource pack for Circinus\n(Requires \ue691ACRP)\""
+    },
+    "file/Deithwen_Details.zip": {
+      "title": "\"\uf002 Project Deithwen\"",
+      "description": "\"[Overlay] Resource pack for Deithwen\n(Requires \ue691ACRP)\""
     },
     "file/zHighlightLayers.zip": {
       "title": "\"\ue322 Highlight Layers\"",
