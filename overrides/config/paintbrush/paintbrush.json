@@ -1,0 +1,8 @@
+{
+  "paintknifeAllowDelete": true,
+  "paintknifeAllowAppend": true,
+  "paintknifeFullBlocks": "PARTIAL",
+  "paintknifeDebug": false,
+  "filterFoliage": false,
+  "disableBlockToggles": true
+}
